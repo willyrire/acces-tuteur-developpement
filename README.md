@@ -23,24 +23,59 @@ Le projet accorde une attention particulière à l’expérience utilisateur, à
 
 | Type de fichier | Fichiers | Lignes totales | Code | Commentaires | Vides |
 |---|---:|---:|---:|---:|---:|
-| `.php` | 779 | 61 429 | 48 879 | 4 713 | 7 837 |
+| `.php` | 883 | 70 043 | 55 566 | 5 448 | 9 029 |
 | `.html` | 10 | 2 013 | 1 727 | 50 | 236 |
 | `.css` | 1 | 47 | 38 | 1 | 8 |
-| **Total** | **790** | **63 489** | **50 644** | **4 764** | **8 081** |
+| **Total** | **894** | **72 103** | **57 331** | **5 499** | **9 273** |
 
 ### Répartition des lignes
 
-![Code](https://img.shields.io/badge/Code-79.8%25-blue)
-![Commentaires](https://img.shields.io/badge/Commentaires-7.5%25-green)
-![Lignes vides](https://img.shields.io/badge/Vides-12.7%25-lightgrey)
+![Code](https://img.shields.io/badge/Code-79.5%25-blue)
+![Commentaires](https://img.shields.io/badge/Commentaires-7.6%25-green)
+![Lignes vides](https://img.shields.io/badge/Vides-12.9%25-lightgrey)
 
 **Progression de la répartition :**
 
-`████████████████░░░░` Code (79,8 %)
+`████████████████░░░░` Code (79,5 %)
 
-`██░░░░░░░░░░░░░░░░░░` Commentaires (7,5 %)
+`██░░░░░░░░░░░░░░░░░░` Commentaires (7,6 %)
 
-`███░░░░░░░░░░░░░░░░░` Lignes vides (12,7 %)
+`███░░░░░░░░░░░░░░░░░` Lignes vides (12,9 %)
+
+### Croissance du code source
+
+![Croissance](https://img.shields.io/badge/Croissance-+13.57%25-brightgreen)
+![Fichiers](https://img.shields.io/badge/Nouveaux_fichiers-+104-blue)
+![Lignes](https://img.shields.io/badge/Lignes_supplémentaires-+8614-brightgreen)
+
+Comparaison avec le relevé précédent :
+
+| Indicateur | Précédent | Actuel | Variation | Croissance |
+|---|---:|---:|---:|---:|
+| Fichiers | 790 | 894 | +104 | +13,16 % |
+| Lignes totales | 63 489 | 72 103 | +8 614 | +13,57 % |
+| Code | 50 644 | 57 331 | +6 687 | +13,20 % |
+| Commentaires | 4 764 | 5 499 | +735 | +15,43 % |
+| Lignes vides | 8 081 | 9 273 | +1 192 | +14,75 % |
+
+**Évolution du volume du code source :**
+
+`██████████████████░░` Précédent — 63 489 lignes
+
+`████████████████████` Actuel — 72 103 lignes
+
+### Dernière mise à jour majeure
+
+| Indicateur | Valeur |
+|---|---:|
+| Lignes ajoutées | +26 971 |
+| Lignes supprimées | −9 547 |
+| Total des lignes touchées | 36 518 |
+| Variation nette du diff Git | +17 424 |
+| Branche source | `dev` |
+| Branche cible | `main` |
+
+*Dernière actualisation : 30 novembre 2026.*
 
 ## Objectif du dépôt
 
